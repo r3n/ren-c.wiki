@@ -6,7 +6,7 @@ Core is made up of various modules or parts that together form the Core program.
 
 When VIEW is to be compiled we get an extra module or part
 
-![](![Core](https://github.com/r3n/rencbuild/blob/master/images/ren-c-view.png))
+![View](https://github.com/r3n/rencbuild/blob/master/images/ren-c-view.png)
 
 The VIEW module can contain the code for directly dealing with for example GTK or it is just capable of calling a library that does the hard work.
 
