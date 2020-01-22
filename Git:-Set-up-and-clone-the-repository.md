@@ -25,7 +25,7 @@ Create a folder for the copy of the sources
 
 and clone the repository
 
-`git clone http://www/github.com/r3n/ren-c`
+`git clone https://github.com/r3n/ren-c`
 
 
 
