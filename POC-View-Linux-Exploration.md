@@ -127,3 +127,49 @@ Now a new executable is created! Great!
 Hey nothing happens!
 I changed nothing but this module, what is the cause of this?
 
+I changed the gtk_init function to
+
+>     gtk_init_check( &gvarc, NULL)
+
+and now, after compiling and relinking I get this message
+
+>     PANIC ACTION! called (explicitly or by rebPanic() API)
+> C Source File (anonymous), Line 0, Pointer 0x7f48e7ffff18
+> At evaluator tick: 69873
+> Series VARLIST detected.
+> ...and that VARLIST is of an ERROR!...
+> -- (context)=0x0x7f48e7ffff18 : Context Varlist : tick 69896 ../src/core/d-crash.c @142
+> make error! [
+>     type: 'Script
+>     id: 'arg-required
+>     message: [:arg1 "requires" :arg2 "argument to not be null"]
+>     near: [
+>         request-file: adapt :request-file* ~~ [
+>             filter: default [
+>                 "All files" %*.*
+>                 "Rebol scripts" %*.r
+>                 "Text files" %*.txt
+>             ]
+>         ]
+>         request-dir: chain ...]
+>     where: [do module catch if load-module load-extension for-each _ entrap]
+>     file: _
+>     line: 34
+>     arg1: 'adapt
+>     arg2: 'adaptee
+> ]
+> managed series was likely created during evaluator tick: 69847
+> C Source File ../src/core/m-series.c, Line 492, Pointer 0x55c1cb652f30
+> At evaluator tick: 69896
+> Rebol Internal Error
+> If you need to file a bug in the issue tracker, please give thorough
+> details on how to reproduce the problem:
+
+>     https://github.com/metaeducation/ren-c/issues
+
+> Include the following information in the report:
+
+
+> Executable not built with DEBUG_SERIES_ORIGINS, no more info
+> Traceer/breekpunt-instructie (geheugendump gemaakt)
+
